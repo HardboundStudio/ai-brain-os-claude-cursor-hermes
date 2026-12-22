@@ -1,6 +1,6 @@
-# agent-parity
+# One AI brain (AI OS) for Claude Code, Cursor and Hermes Agent
 
-This is a set of small Python tools that lets Claude Code, Cursor and Hermes Agent work in one folder with the same instructions, the same shared files and the same guard. You write each thing once, and the tools turn it into the format each agent reads.
+People call a shared setup like this a brain or an AI operating system (AI OS). It is a set of small Python tools that lets Claude Code, Cursor and Hermes Agent work in one folder with the same instructions, the same shared files and the same guard. You write each thing once, and the tools turn it into the format each agent reads.
 
 It is for people who run two or more coding agents on the same project and are tired of keeping their settings in step by hand. You need Python 3.9 or later. There is nothing else to install.
 
@@ -77,7 +77,7 @@ python tools/handover.py close my-project 1 --result "the link opens the sign-up
 python tools/safe_edit.py append notes.md --text "..."
 ```
 
-These two tools come from [claude-code-brain](https://github.com/HardboundStudio/claude-code-brain), which explains them in full and adds a memory for Claude Code.
+These two tools come from [claude-code-brain-ai-os](https://github.com/HardboundStudio/claude-code-brain-ai-os), which explains them in full and adds a memory for Claude Code.
 
 ## Hermes
 
@@ -109,4 +109,4 @@ These two tools come from [claude-code-brain](https://github.com/HardboundStudio
 
 MIT. See [LICENSE](LICENSE).
 
-Made by [Hardbound Studio](https://hardboundstudio.com/?utm_source=github&utm_medium=readme&utm_campaign=agent-parity), private apps bought once.
+Made by [Hardbound Studio](https://hardboundstudio.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-brain-os-claude-cursor-hermes), private apps bought once.

@@ -1,0 +1,13 @@
+{
+  "conversation_id": "string",
+  "generation_id": "string",
+  "model": "string",
+  "hook_event_name": "beforeReadFile",
+  "cursor_version": "1.7.2",
+  "workspace_roots": ["/project"],
+  "user_email": null,
+  "transcript_path": null,
+  "file_path": "/project/file.txt",
+  "content": "<file contents>",
+  "attachments": []
+}

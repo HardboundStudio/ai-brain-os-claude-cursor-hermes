@@ -1,0 +1,9 @@
+{
+  "hook_event_name": "pre_tool_call",
+  "tool_name": "read_file",
+  "tool_input": {"path": "file.txt"},
+  "session_id": "sess_abc123",
+  "cwd": "/home/user/project",
+  "profile": "default",
+  "extra": {"task_id": "...", "tool_call_id": "..."}
+}

@@ -1,0 +1,11 @@
+{
+  "example-local": {
+    "command": "python3",
+    "args": ["/path/to/your_server.py"],
+    "env": {"EXAMPLE_API_KEY": "${EXAMPLE_API_KEY}"}
+  },
+  "example-remote": {
+    "url": "https://mcp.example.com/mcp",
+    "headers": {"Authorization": "Bearer ${EXAMPLE_TOKEN}"}
+  }
+}

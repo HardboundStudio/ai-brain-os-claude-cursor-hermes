@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tmp
+.locks/
+hook-errors.log
+.DS_Store
